@@ -46,3 +46,6 @@ bin
 
 # LLM tools
 .codegraph/
+# Environment files (never commit real API keys!)
+.env
+.env.local

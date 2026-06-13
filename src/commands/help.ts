@@ -98,6 +98,7 @@ export async function printMergedHelp(): Promise<void> {
 	console.log(`  kimchi setup                                ${dim("# first-time interactive setup")}`)
 	console.log(`  kimchi setup-tools                          ${dim("# configure coding tools")}`)
 	console.log(`  kimchi                                      ${dim("# launch the interactive harness")}`)
+	console.log(`  kimchi serve                                ${dim("# start LLM proxy server on localhost")}`)
 	console.log(`  kimchi -p "explain src/cli.ts"              ${dim("# one-shot prompt, no session")}`)
 	console.log(`  kimchi --continue                           ${dim("# resume the most recent session")}`)
 	console.log(`  kimchi claude -p "review this PR"           ${dim("# run Claude Code via Kimchi")}`)

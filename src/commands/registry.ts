@@ -13,6 +13,7 @@ import { runLogin } from "./login.js"
 import { runOpenClaw } from "./openclaw.js"
 import { runOpenCode } from "./opencode.js"
 import { runResources } from "./resources.js"
+import { runServe } from "./serve.js"
 import { runSetupTools } from "./setup-tools.js"
 import { runSetup } from "./setup.js"
 import { runUpdate } from "./update.js"
@@ -30,6 +31,7 @@ export const COMMANDS: CommandDefinition[] = [
 	{ name: "update", summary: "Check for and install Kimchi/package updates", run: runUpdate },
 	{ name: "config", summary: "Inspect or change kimchi config (e.g. telemetry)", run: runConfig },
 	{ name: "resources", summary: "Enable or disable Kimchi hooks, tools, extensions, and plugins", run: runResources },
+	{ name: "serve", summary: "Start the LLM proxy server", run: runServe },
 	{ name: "version", summary: "Print the kimchi version", run: runVersion },
 ]
 
